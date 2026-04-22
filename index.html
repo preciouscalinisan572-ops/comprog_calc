@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VoroCalc 3D</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/controls/OrbitControls.js"></script>
+
+</head>
+
+<body>
+
+<div id="header">
+    <h1>VOROCALC 3D</h1>
+    <p>Voronoi Structural Calculator</p>
+</div>
+
+<div id="app">
+
+    <div id="calc">
+        <div id="display">0</div>
+
+        <div class="grid">
+            <button onclick="num(7)">7</button>
+            <button onclick="num(8)">8</button>
+            <button onclick="num(9)">9</button>
+            <button onclick="set('length')">L</button>
+
+            <button onclick="num(4)">4</button>
+            <button onclick="num(5)">5</button>
+            <button onclick="num(6)">6</button>
+            <button onclick="set('width')">W</button>
+
+            <button onclick="num(1)">1</button>
+            <button onclick="num(2)">2</button>
+            <button onclick="num(3)">3</button>
+            <button onclick="set('height')">H</button>
+
+            <button onclick="num(0)">0</button>
+            <button onclick="dot()">.</button>
+            <button onclick="del()">DEL</button>
+            <button onclick="calc()">=</button>
+        </div>
+    </div>
+
+    <div id="viewer"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
